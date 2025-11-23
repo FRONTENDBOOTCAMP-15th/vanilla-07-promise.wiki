@@ -23,11 +23,11 @@
 
 ## 🧑‍💻 팀원 역할 및소개
 
-| ![김현주]() | ![이승규]() | ![김은재]() | ![윤소라]() |
+| <img src="https://github.com/user-attachments/assets/195ebe45-3b18-4285-ae05-0476f538d092" width="150"/> | <img src="https://github.com/user-attachments/assets/195f8051-bb99-48a6-8ef0-2c26110fc7aa" width="150"/> | <img src="https://github.com/user-attachments/assets/2529e66e-b59a-4b0d-932c-78fa90b33ca0" width="150"/> | <img src="https://github.com/user-attachments/assets/03f33f4a-2afa-4f51-bd7a-5964522483a7" width="150"/> |
 |:--:|:--:|:--:|:--:|
-| **김현주**  | **이승규** | **김은재**  | **윤소라**  |
-| 조장(PM), PM | PL | 서기 | 발표 |
-| 로그인 및 글쓰기 | 발견(관련 키워드 검색) | 메인 및 상세 페이지 | 마이페이지, 작가 홈 및 내 서랍 페이지 |
+| **김현주** | **이승규** | **김은재** | **윤소라** |
+| 조장(PM) | PL | 서기 | 발표 |
+| 로그인 및 글쓰기 | 발견 (관련 키워드 검색) | 메인 및 상세 페이지 | 작가 홈 및 내 서랍 페이지 |
 
 
 
